@@ -23,11 +23,11 @@ Build one phase at a time on its own git branch. Each phase is a small, reviewab
 - [x] Carry valid booking details into Pre-order.
 
 ## Phase 4 — Pre-order
-- [ ] Let guests add menu items and set quantities, including adding more dishes by returning to Menu and Dish Details.
-- [ ] Show each ordered dish, quantity, item subtotal, and total in UZS.
-- [ ] Require the pre-order to be placed at least two hours before the booking time and explain when the cutoff has passed.
-- [ ] Calculate kitchen start time as booking time minus the longest preparation time among the selected dishes.
-- [ ] Carry booking and pre-order details to Booking Confirmation.
+- [x] Let guests add menu items and set quantities, including adding more dishes by returning to Menu and Dish Details.
+- [x] Show each ordered dish, quantity, item subtotal, and total in UZS.
+- [x] Require the pre-order to be placed at least two hours before the booking time and explain when the cutoff has passed.
+- [x] Calculate kitchen start time as booking time minus the longest preparation time among the selected dishes.
+- [x] Carry booking and pre-order details to Booking Confirmation.
 
 ## Phase 5 — Booking confirmation and local persistence
 - [ ] Define the Customer, MenuItem, Table, Booking, PreOrder, OrderItem, and BookingStatus types to match `specs/tech-stack.md` and the class diagram.

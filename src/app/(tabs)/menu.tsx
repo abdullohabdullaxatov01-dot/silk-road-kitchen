@@ -6,7 +6,7 @@ import { usePreOrder } from '@/context/pre-order';
 
 export default function MenuScreen() {
   const [category, setCategory] = useState<MenuCategory>('Starters');
-  const { items } = usePreOrder();
+  const { items, booking } = usePreOrder();
   const visibleItems = menuItems.filter((item) => item.category === category);
   const selectedCount = items.reduce((total, item) => total + item.quantity, 0);
 
@@ -42,6 +42,11 @@ export default function MenuScreen() {
         {selectedCount > 0 && <View style={styles.selectionNote}>
           <Text style={styles.selectionText}>{selectedCount} {selectedCount === 1 ? 'dish' : 'dishes'} selected for your pre-order</Text>
         </View>}
+        {booking && <Link href="/pre-order" asChild>
+          <Pressable accessibilityRole="button" style={styles.returnButton}>
+            <Text style={styles.returnButtonText}>Return to Pre-order</Text>
+          </Pressable>
+        </Link>}
       </ScrollView>
     </SafeAreaView>
   );
@@ -71,4 +76,6 @@ const styles = StyleSheet.create({
   arrow: { color: '#8A4D31', fontSize: 28, paddingHorizontal: 4 },
   selectionNote: { padding: 14, borderRadius: 12, backgroundColor: '#F1E4D2', marginTop: 4 },
   selectionText: { color: '#713D27', fontWeight: '600', textAlign: 'center' },
+  returnButton: { minHeight: 52, alignItems: 'center', justifyContent: 'center', marginTop: 14, borderRadius: 12, backgroundColor: '#8A4D31' },
+  returnButtonText: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
 });
