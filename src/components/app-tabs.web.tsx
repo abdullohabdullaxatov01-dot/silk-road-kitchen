@@ -20,7 +20,7 @@ export default function AppTabs() {
       <TabSlot style={styles.content} />
       <TabList asChild>
         <CustomTabList>
-          <TabTrigger name="index" href="/(tabs)/index" asChild>
+          <TabTrigger name="index" href="/" asChild>
             <TabButton>Home</TabButton>
           </TabTrigger>
           <TabTrigger name="menu" href="/menu" asChild>
