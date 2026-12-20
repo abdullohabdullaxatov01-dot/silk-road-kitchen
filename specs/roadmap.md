@@ -17,10 +17,10 @@ Build one phase at a time on its own git branch. Each phase is a small, reviewab
 - [x] Keep the selected dish available to the later pre-order flow.
 
 ## Phase 3 — Booking details
-- [ ] Build Book a Table with date, time, guest count, customer name, and phone fields.
-- [ ] Validate required fields, guest count, and date/time input.
-- [ ] Do not show a table picker or claim availability; there is no server to check or assign tables.
-- [ ] Carry valid booking details into Pre-order.
+- [x] Build Book a Table with date, time, guest count, customer name, and phone fields.
+- [x] Validate required fields, guest count, and date/time input.
+- [x] Do not show a table picker or claim availability; there is no server to check or assign tables.
+- [x] Carry valid booking details into Pre-order.
 
 ## Phase 4 — Pre-order
 - [ ] Let guests add menu items and set quantities, including adding more dishes by returning to Menu and Dish Details.
