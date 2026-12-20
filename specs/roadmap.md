@@ -30,17 +30,17 @@ Build one phase at a time on its own git branch. Each phase is a small, reviewab
 - [x] Carry booking and pre-order details to Booking Confirmation.
 
 ## Phase 5 — Booking confirmation and local persistence
-- [ ] Define the Customer, MenuItem, Table, Booking, PreOrder, OrderItem, and BookingStatus types to match `specs/tech-stack.md` and the class diagram.
-- [ ] Save the booking, customer details, confirmation number, status, and optional pre-order locally with AsyncStorage.
-- [ ] On guest confirmation, create the booking with `confirmed` status and a confirmation number.
-- [ ] Show the confirmation number, date, time, guest count, status, and pre-order total/items as in the wireframe.
-- [ ] Provide a route from confirmation to My Bookings.
+- [x] Define the Customer, MenuItem, Table, Booking, PreOrder, OrderItem, and BookingStatus types to match `specs/tech-stack.md` and the class diagram.
+- [x] Save the booking, customer details, confirmation number, status, and optional pre-order locally with AsyncStorage.
+- [x] On guest confirmation, create the booking with `confirmed` status and a confirmation number.
+- [x] Show the confirmation number, date, time, guest count, status, and pre-order total/items as in the wireframe.
+- [x] Provide a route from confirmation to My Bookings.
 
 ## Phase 6 — My Bookings and cancellation
-- [ ] Load and display locally saved bookings in My Bookings.
-- [ ] Show date, time, guest count, status, confirmation number, and pre-order dishes and quantities when present.
-- [ ] Allow a guest to cancel a booking and persist its `cancelled` status.
-- [ ] Display the `requested`, `confirmed`, and `cancelled` statuses clearly.
+- [x] Load and display locally saved bookings in My Bookings.
+- [x] Show date, time, guest count, status, confirmation number, and pre-order dishes and quantities when present.
+- [x] Allow a guest to cancel a booking and persist its `cancelled` status.
+- [x] Display the `requested`, `confirmed`, and `cancelled` statuses clearly.
 
 ## Phase 7 — Final checks and handoff
 - [ ] Check the full flow: Home → Menu → Dish Details → Book a Table → Pre-order → Booking Confirmation → My Bookings.

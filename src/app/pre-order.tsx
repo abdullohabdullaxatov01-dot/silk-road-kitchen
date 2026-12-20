@@ -1,4 +1,4 @@
-import { Link, useLocalSearchParams } from 'expo-router';
+import { Link, router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { usePreOrder } from '@/context/pre-order';
@@ -56,6 +56,7 @@ export default function PreOrderScreen() {
       total,
       kitchenStartTime: kitchenStart ? formatDateTime(kitchenStart) : null,
     });
+    router.push('/booking-confirmation');
   }
 
   return (
