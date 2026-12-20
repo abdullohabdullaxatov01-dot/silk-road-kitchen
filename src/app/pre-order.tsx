@@ -125,7 +125,7 @@ export default function PreOrderScreen() {
         </Text>}
 
         <View style={styles.navigation}>
-          <Link href="/" style={styles.navLink}>Home</Link>
+          <Link href="/(tabs)/index" style={styles.navLink}>Home</Link>
           <Link href="/menu" style={styles.navLink}>Menu</Link>
           <Link href="/bookings" style={styles.navLink}>My Bookings</Link>
         </View>
@@ -164,3 +164,4 @@ const styles = StyleSheet.create({
   navigation: { flexDirection: 'row', justifyContent: 'space-around', borderTopWidth: 1, borderTopColor: '#E9DED0', marginTop: 24, paddingTop: 18 },
   navLink: { color: '#713D27', fontSize: 15, fontWeight: '600' },
 });
+

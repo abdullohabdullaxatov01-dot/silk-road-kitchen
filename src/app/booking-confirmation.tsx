@@ -83,7 +83,7 @@ export default function BookingConfirmationScreen() {
           <Text style={styles.primaryText}>My Bookings</Text>
         </Pressable>}
         <View style={styles.navigation}>
-          <Link href="/" style={styles.link}>Home</Link>
+          <Link href="/(tabs)/index" style={styles.link}>Home</Link>
           <Link href="/menu" style={styles.link}>Menu</Link>
           <Link href="/bookings" style={styles.link}>My Bookings</Link>
         </View>
@@ -112,3 +112,4 @@ const styles = StyleSheet.create({
   navigation: { flexDirection: 'row', justifyContent: 'space-around', borderTopWidth: 1, borderTopColor: '#E9DED0', marginTop: 24, paddingTop: 18 },
   link: { color: '#713D27', fontSize: 15, fontWeight: '600' },
 });
+

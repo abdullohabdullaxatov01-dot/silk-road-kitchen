@@ -20,7 +20,7 @@ export default function AppTabs() {
       <TabSlot style={styles.content} />
       <TabList asChild>
         <CustomTabList>
-          <TabTrigger name="index" href="/" asChild>
+          <TabTrigger name="index" href="/(tabs)/index" asChild>
             <TabButton>Home</TabButton>
           </TabTrigger>
           <TabTrigger name="menu" href="/menu" asChild>
@@ -90,3 +90,5 @@ const styles = StyleSheet.create({
     opacity: 0.72,
   },
 });
+
+

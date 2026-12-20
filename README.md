@@ -1,8 +1,12 @@
-# Silk Road Kitchen â€” mobile app
+# Silk Road Kitchen — mobile app
 
-Silk Road Kitchen is a busy family restaurant in Tashkent. On Friday and Saturday
-evenings every table is taken, and guests wait 40 minutes for plov that takes an
-hour to cook. The restaurant wants a mobile app.
+Silk Road Kitchen is a guest-facing restaurant app for browsing the menu, booking a table, and pre-ordering dishes. It helps guests plan ahead and helps the kitchen prepare for longer-cooking dishes. Bookings are saved locally on the device.
+
+## Run the app
+
+1. Install dependencies with `npm install`.
+2. Start Expo with `npx expo start`.
+3. Press `w` in the terminal to open the app in a web browser, or scan the QR code with Expo Go on your phone.
 
 ## Input from stakeholders
 
