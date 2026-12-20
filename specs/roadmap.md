@@ -10,11 +10,11 @@ Build one phase at a time on its own git branch. Each phase is a small, reviewab
 - [x] Make `View menu` open Menu and `Book a table` open a placeholder Book a table screen; implement the booking form in Phase 3.
 
 ## Phase 2 — Menu and dish details
-- [ ] Add mock menu items with names, categories, UZS prices, descriptions, photos, and preparation minutes.
-- [ ] Show menu categories and dish rows/cards with photos, names, and UZS prices.
-- [ ] Build Dish Details with photo, description, price, and preparation time.
-- [ ] Add a Book a Table action from Dish Details to continue the specified flow: Home → Menu → Dish Details → Book a Table.
-- [ ] Keep the selected dish available to the later pre-order flow.
+- [x] Add mock menu items with names, categories, UZS prices, descriptions, local placeholder visuals, and preparation minutes.
+- [x] Show menu categories and dish rows/cards with placeholder visuals, names, and UZS prices.
+- [x] Build Dish Details with placeholder visual, description, price, and preparation time.
+- [x] Add a Book a Table action from Dish Details to continue the specified flow: Home → Menu → Dish Details → Book a Table.
+- [x] Keep the selected dish available to the later pre-order flow.
 
 ## Phase 3 — Booking details
 - [ ] Build Book a Table with date, time, guest count, customer name, and phone fields.

@@ -1,7 +1,9 @@
-import { Link } from 'expo-router';
+import { useRouter } from 'expo-router';
 import { Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 export default function HomeScreen() {
+  const router = useRouter();
+
   return (
     <SafeAreaView style={styles.safeArea}>
       <ScrollView contentContainerStyle={styles.content}>
@@ -25,17 +27,19 @@ export default function HomeScreen() {
           <Text style={styles.hoursValue}>Open daily 11:00-23:00</Text>
         </View>
 
-        <Link href="/book-a-table" asChild>
-          <Pressable accessibilityRole="button" style={({ pressed }) => [styles.secondaryButton, pressed && styles.buttonPressed]}>
-            <Text style={styles.secondaryButtonText}>Book a table</Text>
-          </Pressable>
-        </Link>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/book-a-table')}
+          style={({ pressed }) => [styles.secondaryButton, pressed && styles.buttonPressed]}>
+          <Text style={styles.secondaryButtonText}>Book a table</Text>
+        </Pressable>
 
-        <Link href="/menu" asChild>
-          <Pressable accessibilityRole="button" style={({ pressed }) => [styles.button, pressed && styles.buttonPressed]}>
-            <Text style={styles.buttonText}>View menu</Text>
-          </Pressable>
-        </Link>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.navigate('/(tabs)/menu')}
+          style={({ pressed }) => [styles.button, pressed && styles.buttonPressed]}>
+          <Text style={styles.buttonText}>View menu</Text>
+        </Pressable>
       </ScrollView>
     </SafeAreaView>
   );
