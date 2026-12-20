@@ -10,6 +10,7 @@ export default function TabLayout() {
         <Stack screenOptions={{ headerShown: false }}>
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="book-a-table" />
+          <Stack.Screen name="pre-order" />
           <Stack.Screen name="dish-details/[id]" />
         </Stack>
       </PreOrderProvider>

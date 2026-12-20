@@ -15,7 +15,7 @@ Collect valid booking details from a guest and carry them, with any selected dis
 2. **Validate booking details**
    - Reject dates in the past and require a future time when the guest selects today.
    - Restrict time choices to 30-minute slots from 11:00 through 22:30.
-   - Restrict guest count to 1–12 and require non-empty name and phone fields.
+   - Restrict guest count to 1-12 and require non-empty name and phone fields.
    - Show clear, accessible validation feedback and prevent continuing until the details are valid.
 
 3. **Hand details to Pre-order**
